@@ -1,0 +1,2 @@
+{ "name": "shelf-sort", "private": true, "version": "1.0.0",
+  "scripts": { "build": "node tools/build.js", "check": "node tools/check-levels.js", "gen": "node tools/gen.js" } }
